@@ -1,12 +1,12 @@
 <?php
 
 namespace App\Http\Controllers;
+
 use App\Models\Penduduk;
 use App\Models\Surat;
 use App\Models\Pengaduan;
-use Illuminate\Http\Request;
 
-class DashboardControlller extends Controller
+class DashboardController extends Controller
 {
     public function index()
 {

@@ -14,14 +14,14 @@
         <a class="block rounded-lg p-2"
            href="{{ route('admin.dashboard') }}">Dashboard</a>
         <a class="block rounded-lg p-2"
-           href="{{ route('admin.penduduk.index') }}">
+           href="#">
           Kependudukan</a>
          <a class="block rounded-lg p-2"
-           href="{{ route('admin.surat.index') }}">
+           href="#">
           E-Surat</a>
          <a class="block rounded-lg p-2"
-           href="{{ route('admin.berita.index') }}">
-          Aduan Warga</a>
+           href="#">
+          Berita / Aduan</a>
         @hasrole('admin')
 @endhasrole
       </nav>

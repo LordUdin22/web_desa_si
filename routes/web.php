@@ -31,9 +31,9 @@ Route::middleware('auth')->group(function () {
     Route::post('/logout', [AuthController::class, 'logout'])
         ->name('logout');
 
-    Route::get('/akun', fn () => view('welcome'))
+    Route::get('/akun', [AkunController::class, 'index'])
         ->name('akun');
 
-    Route::get('/admin', fn () => redirect()->route('home'))
+    Route::get('/admin', [DashboardController::class, 'index'])
         ->name('admin.dashboard');
 });

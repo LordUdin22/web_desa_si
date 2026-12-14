@@ -33,11 +33,11 @@
 
 
 <div class="mt-6 grid gap-4 md:grid-cols-2">
-    <a href="{{ route('admin.surat.index') }}" class="card p-5">
+    <a href="#" class="card p-5">
         <h2 class="text-xl font-black">📑 Verifikasi E-Surat</h2>
         <p class="mt-2 text-sm">Periksa permohonan dan perbarui status.</p>
     </a>
-    <a href="{{ route('admin.pengaduan.index') }}" class="card p-5">
+    <a href="#" class="card p-5">
         <h2 class="text-xl font-black">📢 Tindak Lanjut Aduan</h2>
         <p class="mt-2 text-sm">Baca aduan warga dan berikan respons.</p>
     </a>
